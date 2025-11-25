@@ -1,0 +1,169 @@
+.contactFirst {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    width: 85%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.contact {
+    width: 50%;
+}
+
+.contact h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.contact p {
+    opacity: .8;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+.icon1 {
+    margin-top: 25px;
+    padding-left: 31px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 26px;
+}
+
+.iconBox {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.iconss {
+    color: white;
+    background: linear-gradient(to right, #6ee2ff, #d57aff);
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    text-align: center;
+    padding: 1px;
+    align-items: center;
+    transition: transform 0.3s;
+}
+
+.iconss:hover {
+    transform: scale(1.7);
+
+}
+
+.formbox {
+    width: 50%;
+    padding: 30px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formbox label {
+    color: #fff;
+    font-size: 16px;
+}
+
+.inpbox {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.formbox button {
+    width: 140px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    background: linear-gradient(to right, #6ee2ff, #d57aff);
+    color: #000;
+}
+
+.contactThird{
+    padding-top: 150px;
+}
+
+
+@media only screen and (max-width:768px) {
+    .contactFirst {
+        flex-direction: column;
+        padding: 0px;
+        gap: 16px;
+    }
+
+    .bg-third{
+        padding-top: 25px;
+    }
+
+    .iconBox {
+        flex-direction: column;
+    }
+
+    .contact {
+        width: 100%;
+    }
+
+    .formbox {
+        width: 100%;
+    }
+    .formbox button{
+        margin: auto;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 25px;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 18px;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.hori {
+    width: 92%;
+    height: 2px;
+    background-color: #79e6f3;
+    border: none;
+    margin: 20px auto;
+}
+
+@media (min-width:769px) and (max-width:2560px) {
+    .footer {
+        gap: 46%;
+    }
+}
+
+.formbox>input:focus {
+    outline: 2px solid #780a5d;
+    outline-offset: 2px;
+}
+
+.formbox>button {
+    transition: transform 0.3s;
+}
+
+.formbox>button:hover {
+    transform: scale(1.2);
+}

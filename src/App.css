@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+header>nav>ul>li {
+  @apply px-2
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.bg-primary {
+  background: radial-gradient(circle at right center,
+      rgb(149, 63, 183),
+      rgba(64, 20, 120, 0.5),
+      rgba(11, 15, 41, 1)),
+    linear-gradient(to bottom, #120A35, #0B0F29);
+  align-items: center;
+}
+
+.bg-text {
+  background: linear-gradient(to right, #79e6f3, #8c39a2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-secondary {
+  background-color: #100426;
+}
+
+.mobileNav {
+  @apply fixed left-0 bg-gray-600 w-full;
+  top: 4.5rem;
+  z-index: 1;
+
+}
+
+.mobileNav {
+  height: 40.333333%;
+}
+
+.mobileNav>li {
+  height: 25%;
+}
+
+.mobileNav>li {
+  @apply w-full text-center border-b-2 py-2;
+}
+
+.iconImg {
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+  opacity: 0.7;
+}
+
+.iconImg:hover {
+  color: #79e6f3;
+  transform: scale(1.2);
+  cursor: pointer;
+  text-decoration: underline;
+  opacity: 1;
+  cursor: pointer;
+}
+
+.download {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: blue;
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideLeft 3s ease-out forwards;
+}
+
+
+.firstAnime {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.firstAnime::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -20%;
+  width: 40%;
+  height: 4px;
+  background: linear-gradient(90deg, #79e6f3, #8c39a2);
+  border-radius: 4px;
+  animation: slide 3s ease-in-out infinite;
+}
+
+@keyframes slide {
+  0% {
+    left: -10%;
+  }
+
+  50% {
+    left: 50%;
+  }
+
+  100% {
+    left: -10%;
+  }
+}
+
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.slide-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideLeft 2s ease-out forwards;
+}
+
+.contactBtn {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideLeft 5s ease-out forwards;
+}
+
+.icon-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideLeft 4s ease-out forwards;
+}
+
+
+@keyframes slideLeft {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.contactBtn {
+  width: 140px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(to right, #6ee2ff, #d57aff);
+  color: white;
+}
+
+.view {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+@media (min-width:320px) and (max-width:768px) {
+  .firstImg {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .firstPara {
+    margin: 20px 0px;
+  }
+}
