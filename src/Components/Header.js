@@ -9,7 +9,7 @@ const Header = () => {
 
     return (
         <header className="flex justify-between  px-5 py-3 bg-primary">
-            <a className="font-bold text-white" href='#'><img src={Icon} alt="mainLogo" style={{width:"50px", height:"50px"}} /></a>
+            <a className="font-bold text-white" href='/'><img src={Icon} alt="mainLogo" style={{width:"50px", height:"50px"}} /></a>
             <nav className="hidden md:block">
                 <ul className='flex text-white'>
                     <li><a href="#home">Home</a></li>
