@@ -9,6 +9,7 @@ import { AiOutlineFacebook } from "react-icons/ai";
 import { useEffect, useState } from 'react';
 import axios from 'axios'
 import ScrollReveal from '../ScrollRevel';
+import Swal from 'sweetalert2'
 
 const Contact = () => {
 
@@ -17,7 +18,7 @@ const Contact = () => {
     const [message, setMessage] = useState("");
 
     useEffect(() => {
-        axios.get(`http://localhost:5000/user`)
+        axios.get(`${process.env.REACT_APP_BACKEND_URL}/user`)
             .then((res => console.log(res.data)))
             .catch((err) => { console.log({ message: err.message }) })
     }, [])
@@ -30,7 +31,7 @@ const Contact = () => {
             return;
         }
         try {
-            const res = await axios.post(`http://localhost:5000/user`, {
+            const res = await axios.post(`${process.env.REACT_APP_BACKEND_URL}/user`, {
                 name, email, message
             })
             console.log(res.data)
@@ -41,6 +42,11 @@ const Contact = () => {
         catch (err) {
             console.log({ message: err.message })
         }
+        Swal.fire({
+            title: "Message sent successfully",
+            icon: "success",
+            draggable: true
+        });
     }
 
 
